@@ -1,0 +1,14 @@
+public_suffix_list.dat
+  h_c08d886a405493 15500-15507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b2a22a5b87f79bc5402d9cb5ecbe6401802aee15",
+  "prompts": {},
+  "humans": {
+    "h_c08d886a405493": {
+      "author": "delano <delano@onetimesecret.com>"
+    }
+  }
+}
